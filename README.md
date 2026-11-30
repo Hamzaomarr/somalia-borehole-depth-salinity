@@ -1,4 +1,4 @@
-# Borehole depth and groundwater salinity in Somalia
+# Borehole depth and groundwater salinity in Somalia: Assessing variation across survey campaigns and predictive reliability
 
 Data and analysis code for the article **"Borehole depth and groundwater salinity in Somalia: Assessing variation across survey campaigns and predictive reliability"**.
 
