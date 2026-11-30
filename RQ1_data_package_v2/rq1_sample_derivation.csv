@@ -1,0 +1,11 @@
+step,records_after_step_or_count,change
+Raw records in the survey export,8618,
+Exact duplicate records removed,-361,
+Records after de-duplication,8257,
+"Groundwater sources (boreholes, dug wells, springs)",7124,
+Boreholes,3118,
+With valid coordinates,3117,-1.0
+With electrical conductivity,1816,-1301.0
+With borehole depth greater than 0 m,1758,-58.0
+With a hydrogeology class,1754,-4.0
+With complete covariates,1754,0.0

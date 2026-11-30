@@ -1,0 +1,14 @@
+method,estimand,ratio,lo,hi,note
+"GAM, common depth smooth (round 2 primary)","all surveys, one common effect",1.09890979500999,1.0318378952398,1.17039907967321,model-based interval; assumes one slope for all surveys
+"GAM, leave the Strategic Boreholes Survey out",all other surveys,1.05963948753085,0.997012606089104,1.12620024729586,audit
+GAM with random depth slope by survey,population average,1.09167105607572,0.946274631762305,1.25791886456101,interval includes between-survey slope variation
+Random-effects meta-analysis of survey-stratified OLS,average survey,1.0611900129682614,0.9315501451081823,1.2088713093301064,"tau=0.130 (log scale), I2=80%"
+Random-effects meta-analysis: prediction interval,a new survey,1.0611900129682614,0.6659978480696565,1.6908827061342069,95% prediction interval for the ratio in a survey not yet seen
+Fixed-effect pooled survey-stratified OLS,larger surveys weighted more,1.174,1.114,1.237,"weights by precision, so dominated by the largest surveys"
+"OLS, district-cluster bootstrap",all boreholes,1.17,0.986,1.385,no survey terms
+"OLS + survey fixed effects, district-cluster bootstrap",within-survey comparison,1.225,1.061,1.407,
+"Quantile regression, quantile 0.25",within-survey comparison,1.2451200614527296,1.019083387777417,1.4096624072807904,survey fixed effects; district-cluster bootstrap
+"Quantile regression, quantile 0.50",within-survey comparison,1.214711802632443,1.0633795555949703,1.3434221003628477,survey fixed effects; district-cluster bootstrap
+"Quantile regression, quantile 0.75",within-survey comparison,1.170773690953698,1.007849397896507,1.3203289899484891,survey fixed effects; district-cluster bootstrap
+"Bayesian hierarchical, survey-specific slopes",population average,1.1983907940308045,1.0490747207683817,1.3898908646662655,"23 divergences, max r_hat 1.010"
+Bayesian hierarchical: prediction,a new survey,1.195936502493653,0.7485172141451618,1.948919459064304,posterior predictive for a survey not yet seen

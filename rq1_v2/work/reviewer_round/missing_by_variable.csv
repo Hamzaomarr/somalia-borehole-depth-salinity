@@ -1,0 +1,12 @@
+variable,missing,of,missing_pct
+Valid coordinates,1,3118,0.03207184092366902
+EC,1301,3118,41.72546504169339
+Depth greater than 0 m,351,3118,11.257216164207826
+Hydrogeological class (within 10 km),7,3118,0.22450288646568314
+Elevation,1,3118,0.03207184092366902
+Rainfall,1,3118,0.03207184092366902
+Distance to coast,1,3118,0.03207184092366902
+Distance to river,1,3118,0.03207184092366902
+"Survey tag (coded as No survey tag, not excluded)",1129,3118,36.209108402822324
+Static water level (not used for eligibility),1033,3118,33.1302116741501
+Functioning status (not used for eligibility),113,3118,3.624118024374599

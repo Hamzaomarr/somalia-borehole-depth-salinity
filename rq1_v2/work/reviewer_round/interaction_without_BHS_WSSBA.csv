@@ -1,0 +1,8 @@
+analysis,n,surveys,F,df,p,districts,chi2,p_wald
+"All surveys, 3 largest groups (original check)",1412,"BHS, No survey tag, WSS_NATl",8.769058013029456,6,2.125180921552998e-09,,,
+"Without BHS and WSS_BA, 3 largest remaining groups",1291,"No survey tag, WSS_GMHS, WSS_NATl",1.9687490323703634,6,0.06714727472174724,,,
+"All 10 surveys, linear log depth by survey",1754,"BHS, HASP, No survey tag, WSD_Pat, WSIS, WSS_BA, WSS_BB, WSS_GM, WSS_GMHS, WSS_NATl",6.4447582657010205,9,4.700241708037605e-09,,,
+"8 surveys without BHS and WSS_BA, linear log depth by survey",1456,"HASP, No survey tag, WSD_Pat, WSIS, WSS_BB, WSS_GM, WSS_GMHS, WSS_NATl",1.6823714007236155,7,0.10912575789886314,,,
+"9 surveys without WSS_BA, linear log depth by survey",1715,"BHS, HASP, No survey tag, WSD_Pat, WSIS, WSS_BB, WSS_GM, WSS_GMHS, WSS_NATl",7.240360708937794,8,1.7590467065447713e-09,,,
+"Within districts, all surveys (original check, Table S11)",1548,"BHS, HASP, No survey tag, WSIS, WSS_BA, WSS_BB, WSS_GM, WSS_GMHS, WSS_NATl",6.294011956744993,8,4.850559471288687e-08,46.0,59.38537919148609,6.151671510656339e-10
+"Within districts, without BHS and WSS_BA",1194,"No survey tag, WSIS, WSS_BB, WSS_GM, WSS_GMHS, WSS_NATl",1.6379016141067164,5,0.14706719461017673,40.0,36.242413516829274,8.494439086003009e-07

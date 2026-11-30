@@ -1,0 +1,13 @@
+design,model,coverage_pct
+Leave-one-survey-out,M1,84.54960091220069
+Leave-one-survey-out,M2,83.35233751425314
+Leave-one-survey-out,M2lin,84.26453819840364
+Leave-one-survey-out,M2r,83.23831242873432
+District-grouped,M1,82.44013683010262
+District-grouped,M2,82.44013683010262
+District-grouped,M2lin,82.78221208665907
+District-grouped,M2r,82.83922462941847
+Spatial block,M0,83.1356898517674
+Spatial block,M1,83.79703534777651
+Spatial block,M2,84.13911060433296
+Spatial block,M3c,83.34093500570125

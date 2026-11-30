@@ -1,0 +1,38 @@
+column,description,unit,original_SWIMS_column_or_name,source
+swims_id,SWIMS record identifier,,Id,SWIMS export
+raw_row_index,1-based row position in the raw export (traceability),,Raw_Row_Index (added by cleaning),cleaning pipeline
+site_id,Identifier of a set of identical coordinates,,Site_ID (added),derived
+"region, district",Administrative region and district,,"Region, District",SWIMS export (district harmonised for letter case only)
+survey_campaign,Survey/dataset the record belongs to; 'No survey tag' where missing (all such records are dated 2022),,Metadata Tag,SWIMS export
+inspection_date,"Inspection date, ISO format",yyyy-mm-dd,Enter the date of source inspection,"SWIMS export, parsed"
+"latitude, longitude",Cleaned coordinates (WGS 84),degrees,"Latitude_clean, Longitude_clean","SWIMS export, cleaned"
+"utm38n_easting_km, utm38n_northing_km",Projected coordinates used for the spatial smooth and blocks,km,,derived (EPSG:32638)
+borehole_depth_m,Reported borehole depth from a local datum to the bottom of the well shaft (total vs current depth not specified in the SWIMS manual),m,What is the depth of this borehole (m)?,SWIMS export
+ec_uS_cm,Electrical conductivity (SWIMS protocol: reported at 25 degrees C),uS/cm,Electrical Conductivity (µs/cm),SWIMS export
+"log_depth, log_ec",Natural logarithms of depth and EC,"ln(m), ln(uS/cm)",,derived
+hydrogeology_class_code,Aquifer type and productivity class of the Africa Groundwater Atlas polygon containing the borehole Obtained by point-in-polygon; boreholes outside every polygon (see hg_assignment_method) were assigned to the nearest polygon within 10 km. Code letter I = igneous (in Somalia the polygons coded I are labelled Quaternary volcanic).,,GWPIin_HG_Code,"BGS Africa Groundwater Atlas, Somalia (1:5,000,000)"
+hydrogeology_unit_pooled,Analysis unit: classes with fewer than 50 boreholes pooled as 'Other units',,,derived
+geology_label,Geology label of the same polygon,,GWPIin_Geology,"BGS Africa Groundwater Atlas, Somalia"
+elevation_m,"Elevation above sea level: validated field GPS value, filled from the DEM when missing or invalid",m,Elevation_final_m,SWIMS export + Somalia DEM (~1.2 km)
+elevation_source,field_gps or dem_1km,,Elevation_final_Source,derived
+chirps_mean_annual_rain_mm_1991_2020,"Mean over 1991-2020 of the annual sum of daily CHIRPS rainfall, nearest 0.05 degree cell",mm/year,CHIRPS_MeanAnnualPrecip_mm_1991_2020,CHIRPS v2.0
+dist_to_coast_km,Distance to the coastline (land borders excluded),km,GWPIin_Dist_Coast_km,Natural Earth boundary
+dist_to_river_km,"Distance to the perennial Juba-Shabelle river system (HydroRIVERS main river 10999453, discharge >= 20 m3/s)",km,GWPIin_Dist_River_km,HydroRIVERS v1.0
+"z_elevation, z_log_rain, z_dist_coast, z_log_dist_river","Standardised covariates used in the models (mean/SD in the analytic sample; river as log(1+km), rain as ln)",SD,,derived
+"spatial_block, cv_fold",50 km block and the spatial cross-validation fold (1-4) assigned to it,,,derived
+qc_flags,Cleaning/quality flags carried from the cleaned SWIMS file,,QC_Flags_v5,cleaning pipeline
+district_raw,District string exactly as in the raw SWIMS export (trimmed),,District,SWIMS export
+district_harmonised,"District after harmonising underscores, spaces and letter case only. Spelling variants (e.g. Buhoodle/Buuhoodle) are NOT merged; look-alike districts such as Xudun and Xudur are different districts",,,derived (v2 rule R1)
+hg_assignment_method,within_polygon or nearest_polygon_within_10km,,,derived (v2 rule R2)
+dist_to_hg_polygon_km,Distance from the borehole to the assigned polygon (0 when inside),km,,derived (v2 rule R2)
+dist_outside_national_polygon_km,Distance outside the national boundary polygon (0 when inside),km,,derived (v2 rule R3)
+flag_ec_lt_100,EC below 100 uS/cm (implausibly low for groundwater; includes one value of 10). 1 = flagged; review flag only,0/1,,derived (v2 rule R3)
+flag_depth_lt_15m,Borehole depth below 15 m (atypical for a borehole). 1 = flagged; review flag only,0/1,,derived (v2 rule R3)
+flag_identical_entry_pair,"Another record has the same district, depth, EC and inspection date (possible copied entry or a well field). 1 = flagged; review flag only",0/1,,derived (v2 rule R3)
+flag_outside_national_polygon,Coordinates fall outside the national boundary polygon. 1 = flagged; review flag only,0/1,,derived (v2 rule R3)
+flag_region_conflict,Record's region differs from the modal region of its district. 1 = flagged; review flag only,0/1,,derived (v2 rule R3)
+flag_local_ec_outlier,EC differs strongly from boreholes within 10 km (may be real spatial heterogeneity). 1 = flagged; review flag only,0/1,,derived (v2 rule R3)
+flag_far_from_district_median,More than 120 km from the district's median location. 1 = flagged; review flag only,0/1,,derived (v2 rule R3)
+flag_reconstructed_coordinates,Coordinates reconstructed from a malformed raw value (documented rule). 1 = flagged; review flag only,0/1,,derived (v2 rule R3)
+flag_tds_gt_ec,Reported TDS exceeds EC (TDS is not in this package; the SWIMS manual does not describe TDS). 1 = flagged; review flag only,0/1,,derived (v2 rule R3)
+flag_no_survey_tag,No Metadata Tag (all such records are dated 2022). 1 = flagged; review flag only,0/1,,derived (v2 rule R3)

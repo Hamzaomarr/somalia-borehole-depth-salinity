@@ -1,0 +1,13 @@
+districts with at least 2 surveys of 25 or more boreholes: 46; boreholes: 1548; surveys: ['BHS', 'HASP', 'No survey tag', 'WSIS', 'WSS_BA', 'WSS_BB', 'WSS_GM', 'WSS_GMHS', 'WSS_NATl']
+F test of depth by survey with district fixed effects: F = 6.294, df = 8, p = 4.851e-08
+cluster-robust Wald test of the same interaction: chi2 = 59.385, df = 8, p = 6.152e-10
+       survey   n  districts  ratio    lo    hi
+          BHS 259         25  1.397 1.162 1.679
+         HASP  26         13  0.913 0.819 1.018
+No survey tag 494         33  1.101 0.994 1.220
+         WSIS  25         10  1.067 0.771 1.475
+       WSS_BA  34          2  0.775 0.488 1.231
+       WSS_BB  27          2  1.240 1.148 1.339
+       WSS_GM  56          7  1.097 0.948 1.270
+     WSS_GMHS 138         16  0.817 0.716 0.932
+     WSS_NATl 489         40  1.008 0.875 1.160

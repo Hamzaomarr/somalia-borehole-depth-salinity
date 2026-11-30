@@ -1,0 +1,9 @@
+{
+ "brier_before": 0.1879206647723607,
+ "brier_after_crossfitted": 0.18659457856264722,
+ "calibration_slope": 0.7406118230951985,
+ "calibration_intercept": 0.10725100028656245,
+ "mean_pred_before": 0.2575550238301796,
+ "mean_pred_after": 0.3133070524706209,
+ "observed": 0.314709236031927
+}

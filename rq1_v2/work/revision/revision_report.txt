@@ -1,0 +1,69 @@
+=== S9a. Boreholes by survey and hydrogeological unit
+unit           CSFK-M/H  U-L/M  CSF-M  B-L  U-M  Other units
+sv                                                          
+BHS                  93     75     18   43   26            4
+HASP                 12     10      3    0    0            1
+No survey tag       287    164    110   67   20            9
+WSD_Pat               5      8      6    0    0            9
+WSIS                  6     12      4    1    1            4
+WSS_BA                0     38      0    1    0            0
+WSS_BB                0     23      0    0    0            4
+WSS_GM                0      9     47    0    0            0
+WSS_GMHS              2     61     62    1    0           12
+WSS_NATl            169    130     59   88   30           20
+
+=== S9b. Within-unit depth ratio (206 m vs 105 m, linear log depth) by survey, cells with at least 30 boreholes; last row of each unit is the F test (ratio col = F, hi col = p)
+    unit                    survey   n   ratio     lo     hi
+CSFK-M/H             No survey tag 287  1.1425 1.0471 1.2466
+CSFK-M/H                  WSS_NATl 169  1.1496 0.8519 1.5514
+CSFK-M/H                       BHS  93  1.4206 1.2336 1.6360
+CSFK-M/H F test of depth by survey 549 11.3879    NaN 0.0000
+   U-L/M             No survey tag 164  1.1416 0.8540 1.5260
+   U-L/M                  WSS_NATl 130  1.0802 0.8601 1.3567
+   U-L/M                       BHS  75  1.7405 1.2428 2.4376
+   U-L/M                  WSS_GMHS  61  0.8720 0.7084 1.0735
+   U-L/M                    WSS_BA  38  0.7732 0.4786 1.2492
+   U-L/M F test of depth by survey 468  5.3897    NaN 0.0003
+   CSF-M             No survey tag 110  0.9611 0.6513 1.4184
+   CSF-M                  WSS_GMHS  62  0.9699 0.7203 1.3060
+   CSF-M                  WSS_NATl  59  1.0988 0.9288 1.3000
+   CSF-M                    WSS_GM  47  1.1483 0.9849 1.3389
+   CSF-M F test of depth by survey 278  1.9046    NaN 0.1292
+
+=== S10. Coverage of 90% predictive intervals
+              design model  coverage_pct
+Leave-one-survey-out    M1          84.5
+Leave-one-survey-out    M2          83.4
+Leave-one-survey-out M2lin          84.3
+Leave-one-survey-out   M2r          83.2
+    District-grouped    M1          82.4
+    District-grouped    M2          82.4
+    District-grouped M2lin          82.8
+    District-grouped   M2r          82.8
+       Spatial block    M0          83.1
+       Spatial block    M1          83.8
+       Spatial block    M2          84.1
+       Spatial block   M3c          83.3
+
+=== S11. In-scope boreholes with depth > 0: 2766; with complete covariates: 2760; with EC: 1754
+selection model pseudo R2 0.187; mean P(EC) 0.636
+analysed boreholes with a weight: 1754 of 1754; weight range 0.69 to 7.14
+                                                     model  ratio    lo    hi    n
+                          OLS, no weights, no survey terms  1.170 0.996 1.374 1754
+         OLS, inverse-probability weights, no survey terms  1.189 1.003 1.411 1754
+                 OLS with survey fixed effects, no weights  1.225 1.074 1.397 1754
+OLS with survey fixed effects, inverse-probability weights  1.232 1.074 1.413 1754
+
+=== S12. Random-effects meta-analysis over all 10 surveys (linear log depth plus covariates, HC3)
+       survey   n    est    se  ratio    lo    hi
+          BHS 259  0.363 0.061  1.438 1.276 1.621
+         HASP  26 -0.208 0.119  0.812 0.643 1.026
+No survey tag 657  0.117 0.034  1.124 1.052 1.202
+      WSD_Pat  28  0.252 0.163  1.286 0.935 1.769
+         WSIS  28  0.080 0.317  1.083 0.582 2.015
+       WSS_BA  39 -0.348 0.648  0.706 0.198 2.512
+       WSS_BB  27  0.086 0.492  1.090 0.416 2.859
+       WSS_GM  56  0.119 0.142  1.126 0.853 1.488
+     WSS_GMHS 138 -0.138 0.100  0.871 0.716 1.059
+     WSS_NATl 496  0.087 0.046  1.091 0.997 1.193
+{'k': 10.0, 'pooled': 1.094, 'lo': 0.974, 'hi': 1.228, 'tau': 0.132, 'I2': 71.832, 'pred_lo': 0.784, 'pred_hi': 1.526}

@@ -1,0 +1,20 @@
+=== A2. Survey-stratified estimates and random-effects meta-analysis (spline 3 df; cluster-robust by district within each group)
+                     group   n  districts  log_ratio    se  ratio    lo    hi
+                  WSS_NATl 496         44      0.092 0.095  1.097 0.910 1.322
+             No survey tag 657         39      0.161 0.037  1.175 1.093 1.263
+                       BHS 259         25      0.441 0.075  1.554 1.342 1.799
+                  WSS_GMHS 138         16      0.028 0.073  1.029 0.892 1.186
+Other six surveys (pooled) 204         37      0.059 0.074  1.061 0.918 1.227
+
+random-effects (DL) pooled ratio 1.061 [0.932, 1.209]; tau^2 = 0.0170 (tau = 0.130 on the log scale); Q = 19.76 (df 4, p = 0.0006); I^2 = 80%
+95% prediction interval for the ratio in a new survey: [0.666, 1.691]  (t with 3 df)
+fixed-effect pooled ratio 1.174 [1.114, 1.237]
+
+=== B1. District-cluster bootstrap of the pooled OLS ratio (1000 resamples of whole districts)
+spline 4 df + covariates + unit    point 1.170; district-cluster bootstrap 95% [0.986, 1.385]  (1000 successful resamples)
+... + survey fixed effects         point 1.225; district-cluster bootstrap 95% [1.061, 1.407]  (1000 successful resamples)
+
+=== C1. Quantile regression (spline 4 df + covariates + unit + survey fixed effects); ratio at 206 m vs 105 m; district-cluster bootstrap (300)
+tau = 0.25: ratio 1.245 [1.019, 1.410]  (300 resamples)
+tau = 0.50: ratio 1.215 [1.063, 1.343]  (300 resamples)
+tau = 0.75: ratio 1.171 [1.008, 1.320]  (300 resamples)

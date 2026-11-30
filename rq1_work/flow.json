@@ -1,0 +1,51 @@
+{
+ "head": [
+  [
+   "Raw records in the survey export",
+   8618
+  ],
+  [
+   "Exact duplicate records removed",
+   -361
+  ],
+  [
+   "Records after de-duplication",
+   8257
+  ],
+  [
+   "Groundwater sources (boreholes, dug wells, springs)",
+   7124
+  ],
+  [
+   "Boreholes",
+   3118
+  ]
+ ],
+ "steps": [
+  [
+   "With valid coordinates",
+   3117,
+   1
+  ],
+  [
+   "With electrical conductivity",
+   1816,
+   1301
+  ],
+  [
+   "With borehole depth greater than 0 m",
+   1758,
+   58
+  ],
+  [
+   "With a hydrogeology class",
+   1754,
+   4
+  ],
+  [
+   "With complete covariates",
+   1754,
+   0
+  ]
+ ]
+}

@@ -1,0 +1,10 @@
+﻿GP range candidates (km): 25 50 100 200 400  REML: 1643.85 1658.16 1670.71 1674.73 1677  -> chosen 25 
+CV jobs failed or timed out: 0 of 80 
+CV done 6.5 min
+  model      crps nlog_score covered90     brier
+1    M0 0.4194906   1.139121 0.8313569 0.1947397
+2    M1 0.4119909   1.114965 0.8379704 0.1874674
+3    M2 0.4098964   1.105601 0.8413911 0.1879207
+4   M3c 0.4198989   1.133294 0.8334094 0.1950545
+Final fits done 7.2 min
+ALL DONE 7.7 min

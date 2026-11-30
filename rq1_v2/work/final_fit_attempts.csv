@@ -1,0 +1,15 @@
+"scenario","attempt"
+"Primary model (harmonised districts)",1
+"First-pass district coding (71 levels)",1
+"Gaussian likelihood",1
+"No spatial smooth",1
+"Excluding EC < 100 or depth < 15 m",1
+"Excluding one of each identical-entry pair",1
+"Excluding TDS > EC records",1
+"Excluding records without a survey tag",1
+"Excluding local EC outliers",1
+"Excluding boreholes within 5 km of a class boundary",1
+"Excluding nearest-polygon class assignments",1
+"Excluding all review flags",1
+"Depth between 1st and 99th percentile",1
+"Unit-specific depth smooths (M3c)",1

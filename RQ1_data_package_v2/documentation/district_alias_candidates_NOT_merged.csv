@@ -1,0 +1,7 @@
+name_a,name_b,similarity,regions_a,regions_b,n_a,n_b,recommendation
+Buhoodle,Buuhoodle,0.94,Togdheer:9; Sool:1,Togdheer:14,10,14,possible transliteration variant: confirm with a gazetteer before merging
+Galdogob,Goldogob,0.88,Mudug:26,Mudug:25,26,25,possible transliteration variant: confirm with a gazetteer before merging
+Galkacyo,Galkayo,0.93,Mudug:82,Mudug:72,82,72,possible transliteration variant: confirm with a gazetteer before merging
+Garoowe,Garowe,0.92,Nugaal:18,Nugaal:19,18,19,possible transliteration variant: confirm with a gazetteer before merging
+Laas Caanood,Las Caanood,0.95,Sool:24,Sool:32,24,32,possible transliteration variant: confirm with a gazetteer before merging
+Xudun,Xudur,0.8,Sool:9,Bakool:6,9,6,DO NOT MERGE: different regions in the data; confirm with a gazetteer

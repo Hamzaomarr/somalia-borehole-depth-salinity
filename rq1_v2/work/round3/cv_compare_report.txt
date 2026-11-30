@@ -1,0 +1,44 @@
+rows 14032 | models ['M1', 'M2', 'M2lin', 'M2r'] | designs ['district', 'survey'] | NaN 0
+
+=== Leave-one-survey-out CV: mean scores (lower is better)
+         CRPS  neg log score   Brier    RMSE  coverage90
+M1     0.4216         1.1433  0.1838  0.7935      0.8455
+M2     0.4227         1.1481  0.1836  0.7943      0.8335
+M2lin  0.4196         1.1372  0.1820  0.7925      0.8426
+M2r    0.4155         1.1262  0.1799  0.7880      0.8324
+  M2 - M1 (common depth smooth vs none)          dCRPS +0.0011 [-0.0022, +0.0063]  (bootstrap over 10 held-out surveys)  includes 0
+  M2lin - M1 (linear log depth vs none)          dCRPS -0.0020 [-0.0052, +0.0007]  (bootstrap over 10 held-out surveys)  includes 0
+  M2r - M2 (random survey slope vs common)       dCRPS -0.0072 [-0.0151, -0.0019]  (bootstrap over 10 held-out surveys)  EXCLUDES 0
+  M2r - M1                                       dCRPS -0.0061 [-0.0151, -0.0000]  (bootstrap over 10 held-out surveys)  EXCLUDES 0
+
+=== District-grouped (16 folds) CV: mean scores (lower is better)
+         CRPS  neg log score   Brier    RMSE  coverage90
+M1     0.4117         1.1471  0.1983  0.7446      0.8244
+M2     0.4093         1.1399  0.1962  0.7400      0.8244
+M2lin  0.4081         1.1358  0.1959  0.7380      0.8278
+M2r    0.4004         1.1152  0.1927  0.7272      0.8284
+  M2 - M1 (common depth smooth vs none)          dCRPS -0.0024 [-0.0084, +0.0040]  (bootstrap over 64 held-out districts)  includes 0
+  M2lin - M1 (linear log depth vs none)          dCRPS -0.0036 [-0.0071, -0.0002]  (bootstrap over 64 held-out districts)  EXCLUDES 0
+  M2r - M2 (random survey slope vs common)       dCRPS -0.0089 [-0.0157, -0.0038]  (bootstrap over 64 held-out districts)  EXCLUDES 0
+  M2r - M1                                       dCRPS -0.0113 [-0.0195, -0.0031]  (bootstrap over 64 held-out districts)  EXCLUDES 0
+  M2 - M1 (common depth smooth vs none)          dCRPS -0.0024 [-0.0052, +0.0029]  (bootstrap over 10 held-out surveys)  includes 0
+  M2lin - M1 (linear log depth vs none)          dCRPS -0.0036 [-0.0048, -0.0003]  (bootstrap over 10 held-out surveys)  EXCLUDES 0
+  M2r - M2 (random survey slope vs common)       dCRPS -0.0089 [-0.0210, -0.0029]  (bootstrap over 10 held-out surveys)  EXCLUDES 0
+  M2r - M1                                       dCRPS -0.0113 [-0.0239, -0.0037]  (bootstrap over 10 held-out surveys)  EXCLUDES 0
+
+Per held-out survey: CRPS of M1 (no depth) vs M2 (common depth smooth); negative = depth helps
+                                                 n  CRPS_M1  CRPS_M2  M2_minus_M1
+Hydrogeological Survey and Assessment of Sele   26   0.3623   0.3485      -0.0139
+No survey tag                                  657   0.3327   0.3337       0.0010
+Strategic Boreholes Survey – BHS               259   0.4742   0.4787       0.0045
+Strategic Water Sources Survey in Banadir Reg   39   1.7425   1.7337      -0.0088
+Strategic Water Sources Survey in Bay and Bak   27   0.2988   0.2896      -0.0092
+Strategic Water Sources Survey in Galmudug St   56   0.3102   0.3113       0.0011
+Strategic Water Sources Survey in Galmudug, H  138   0.3144   0.3298       0.0154
+Strategic Water Sources Survey – WSS_NATl      496   0.4654   0.4624      -0.0029
+Water Sources Data from Partners – WSD_Pat      28   0.3655   0.3857       0.0202
+Water Sources Inventory Survey – WSIS           28   0.3867   0.3774      -0.0092
+
+=== C2. Gradient boosting with versus without depth (same grouped folds); RMSE and MAE of log EC
+survey   : RMSE without depth 0.7651, with depth 0.7666 | MSE change +0.0022 [-0.0091, +0.0413] | MAE without 0.5412, with 0.5428, change +0.0015 [-0.0035, +0.0135]  (bootstrap over 10 surveys)
+district : RMSE without depth 0.7632, with depth 0.7587 | MSE change -0.0069 [-0.0259, +0.0113] | MAE without 0.5649, with 0.5593, change -0.0056 [-0.0182, +0.0065]  (bootstrap over 64 districts)

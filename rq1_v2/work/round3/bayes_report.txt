@@ -1,0 +1,29 @@
+chains combined: 4 draws per chain: 1000
+divergent transitions: 23
+                 mean     sd  hdi_2.5%  hdi_97.5%  mcse_mean  mcse_sd  ess_bulk  ess_tail  r_hat
+ratio_pop       1.205  0.088     1.040      1.379      0.002    0.001    2546.0    3013.0   1.00
+tau_slope       0.317  0.094     0.143      0.499      0.002    0.001    2525.0    2644.0   1.00
+sigma_survey    0.831  0.213     0.488      1.286      0.004    0.004    3374.0    2961.0   1.00
+sigma_district  0.246  0.052     0.147      0.344      0.002    0.001    1044.0    2149.0   1.00
+gp_sd           0.704  0.197     0.388      1.095      0.010    0.016     652.0     293.0   1.00
+gp_range        0.412  0.248     0.075      0.901      0.014    0.020     591.0     259.0   1.01
+sigma           0.368  0.015     0.340      0.397      0.000    0.000    3007.0    2976.0   1.00
+nu              1.532  0.215     1.154      1.978      0.005    0.004    2193.0     593.0   1.00
+max r_hat 1.010; min bulk ESS 591
+
+survey-specific ratio (206 m vs 105 m), posterior median and 95% credible interval:
+                                                 survey   n  ratio    lo    hi
+Hydrogeological Survey and Assessment of Selected Areas  26  1.072 0.906 1.270
+                                          No survey tag 657  1.172 1.078 1.274
+                       Strategic Boreholes Survey – BHS 259  1.547 1.396 1.728
+Strategic Water Sources Survey in Banadir Region – WSS_  39  0.830 0.610 1.160
+Strategic Water Sources Survey in Bay and Bakool Region  27  1.324 0.950 1.906
+Strategic Water Sources Survey in Galmudug State – WSS_  56  1.062 0.847 1.319
+Strategic Water Sources Survey in Galmudug, Hiran, Midd 138  1.010 0.882 1.166
+              Strategic Water Sources Survey – WSS_NATl 496  1.111 1.018 1.214
+             Water Sources Data from Partners – WSD_Pat  28  1.441 1.182 1.750
+                  Water Sources Inventory Survey – WSIS  28  1.219 0.993 1.530
+
+population-average ratio 1.198 [1.049, 1.390]; P(ratio > 1) = 0.995
+ratio for a NEW survey: median 1.196, 95% interval [0.749, 1.949]; P(new-survey ratio > 1) = 0.804
+between-survey SD of the depth slope (tau): median 0.305, 95% interval [0.167, 0.539]
